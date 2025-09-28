@@ -278,7 +278,7 @@ export default function CustomerHome() {
           <img src="/weddingposter2.jpg" alt="weddingposter" className="rounded-xl shadow-lg w-full md:w-1/2" />
           <div className="text-center md:text-left">
             <h3 className="text-xl font-extrabold mb-3">
-              Wedding Car Rental – Arrive in Style on Your Special Day
+              Wedding Car Rental – Arrive in Style on Your Special Days
             </h3>
             <p className="text-gray-700 leading-relaxed">
               Make your big day even more unforgettable with D&M Travel Fast’s premium wedding car rental service.
